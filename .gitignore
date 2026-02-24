@@ -1,0 +1,15 @@
+# Node.js
+node_modules/
+.env
+
+# Vite / React
+client/dist/
+client/node_modules/
+server/node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
